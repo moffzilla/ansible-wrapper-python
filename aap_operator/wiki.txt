@@ -28,6 +28,7 @@ oc get pvc -n aap -o wide
 oc get pod aap-deployment-postgres-15-0 -n aap -o jsonpath='{range .spec.containers[*]}{.name}{"\n  Requests: "}{.resources.requests}{"\n  Limits:   "}{.resources.limits}{"\n"}{end}'
 
 Manifest
+ansible-galaxy collection list
 sudo dnf install ansible-core
 ansible-galaxy collection install ansible.controller
 ansible-galaxy collection install awx.awx

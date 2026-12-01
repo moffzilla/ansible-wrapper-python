@@ -2,13 +2,14 @@ apiVersion: aap.ansible.com/v1alpha1
 kind: AnsibleAutomationPlatform
 metadata:
   name: aap-deployment
-  namespace: aap 
+  namespace: aap
 spec:
   # Explicitly disable Automation Hub and Lightspeed
   hub:
     disabled: true
   lightspeed:
     disabled: true
+    chatbot_config_secret_name: chatbot-configuration-secret
 
   # The operator will deploy Controller, EDA, MCP, and Gateway by default,
   # but you can also explicitly define them as enabled:
