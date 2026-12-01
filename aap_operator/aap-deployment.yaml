@@ -8,9 +8,8 @@ spec:
   hub:
     disabled: true
   lightspeed:
-    disabled: true
+    disabled: false
     chatbot_config_secret_name: chatbot-configuration-secret
-
   # The operator will deploy Controller, EDA, MCP, and Gateway by default,
   # but you can also explicitly define them as enabled:
   controller:
